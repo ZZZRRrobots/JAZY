@@ -74,12 +74,6 @@ button {
 #scene {
   z-index: 2;
   opacity: 1;
-  transition: transform 1.5s ease;
-}
-
-/* Lower the flower during its blooming scene. */
-body[data-scene="transformation"] #scene {
-  transform: translateY(8vh);
 }
 
 #butterflies {
@@ -244,7 +238,13 @@ body[data-scene="transformation"] #scene {
   position: relative;
   z-index: 6;
   align-self: flex-start;
-  margin-top: 10vh;
+  width: 100%;
+  margin-top: 9vh;
+}
+
+.transformation-content .scene-title {
+  max-width: 600px;
+  margin-inline: auto;
 }
 
 /* New Year */
@@ -558,11 +558,11 @@ button:focus-visible {
   }
 
   .transformation-content {
-    margin-top: 10vh;
+    margin-top: 8vh;
   }
 
-  body[data-scene="transformation"] #scene {
-    transform: translateY(6vh);
+  .transformation-content .scene-title {
+    font-size: clamp(38px, 9vw, 58px);
   }
 
   .wish-divider {
